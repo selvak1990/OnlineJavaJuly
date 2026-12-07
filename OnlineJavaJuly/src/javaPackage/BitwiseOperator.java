@@ -1,0 +1,11 @@
+package javaPackage;
+public class BitwiseOperator {
+	public static void main(String[] args) {
+		int a=10,b=5,c=20; //Local Variable
+		//BitwiseOperator --it will check all conditions
+		System.out.println(a<b & a++<c);
+		System.out.println(a);//11
+
+	}
+
+}
